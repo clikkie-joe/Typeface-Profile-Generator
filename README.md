@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="Resources/AppIcon.png" width="128" alt="Typeface Profile Generator">
+<p align="left">
+  <img src="Resources/AppIcon.png" width="96" alt="Typeface Profile Generator">
 </p>
 
 # Typeface Profile Generator
@@ -10,7 +10,7 @@ Typeface Profile Generator turns your font files into ready-to-install `.mobilec
 
 ## Download & Install
 
-1. Download **`Typeface Profile Generator 1.032.dmg`** from the **[Releases](https://github.com/clikkie-joe/Typeface-Profile-Generator/releases)** page.
+1. Download the latest `.dmg` file from the **[Releases](https://github.com/clikkie-joe/Typeface-Profile-Generator/releases)** page.
 2. Open the `.dmg` and drag **Typeface Profile Generator** into your **Applications** folder.
 3. **First launch:** Because this app is distributed independently outside the Mac App Store, macOS may show *"Apple could not verify…"*. Click **Done**, open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**.
 
@@ -28,7 +28,7 @@ Typeface Profile Generator turns your font files into ready-to-install `.mobilec
 - **Choose from Font Book:** Search and select user-installed fonts on your Mac with live font previews.
 - **Smart file handling:** Automatically splits `.ttc` / `.otc` collections, skips unsupported variable or broken fonts with clear messages, and lets you resolve duplicates or replace already-loaded fonts.
 - **Extract original fonts:** Extract font files back out of `.mobileconfig` profiles or split `.ttc` / `.otc` collections.
-- **Built for AirDrop:** **Share / AirDrop All** steps through multiple profiles one at a time so iOS, iPadOS, and visionOS install them without errors.
+- **Built for AirDrop:** Share / AirDrop All steps through multiple profiles one at a time so iOS, iPadOS, and visionOS install them without errors.
 
 ## For Developers
 
