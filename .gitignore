@@ -1,0 +1,7 @@
+# Build artifacts & compiled bundles (distribute via GitHub Releases)
+Build/
+*.app
+*.dmg
+
+# macOS metadata
+.DS_Store
